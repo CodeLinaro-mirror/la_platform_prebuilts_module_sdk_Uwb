@@ -36,7 +36,6 @@ android/ranging/raw/RawDtTagRangingConfig
 android/ranging/raw/RawInitiatorRangingConfig
 android/ranging/raw/RawRangingDevice
 android/ranging/raw/RawResponderRangingConfig
-android/ranging/uwb/DlTdoaPacketParser
 android/ranging/uwb/DlTdoaRangingParams
 android/ranging/uwb/UwbAddress
 android/ranging/uwb/UwbComplexChannel
