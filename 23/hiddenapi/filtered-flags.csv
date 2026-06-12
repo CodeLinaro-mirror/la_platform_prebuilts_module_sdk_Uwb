@@ -374,6 +374,13 @@ Landroid/ranging/ble/rssi/BleRssiRangingParams;->getPeerBluetoothAddress()Ljava/
 Landroid/ranging/ble/rssi/BleRssiRangingParams;->getRangingUpdateRate()I,public-api,sdk,system-api,test-api
 Landroid/ranging/ble/rssi/BleRssiRangingParams;->hashCode()I,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/ranging/ble/rssi/BleRssiRangingParams;->writeToParcel(Landroid/os/Parcel;I)V,public-api,sdk,system-api,test-api
+Landroid/ranging/location/LocationRangingParams$1;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;,public-api,sdk,system-api,test-api
+Landroid/ranging/location/LocationRangingParams$1;->newArray(I)[Ljava/lang/Object;,public-api,sdk,system-api,test-api
+Landroid/ranging/location/LocationRangingParams;->describeContents()I,public-api,sdk,system-api,test-api
+Landroid/ranging/location/LocationRangingParams;->equals(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
+Landroid/ranging/location/LocationRangingParams;->hashCode()I,core-platform-api,public-api,sdk,system-api,test-api
+Landroid/ranging/location/LocationRangingParams;->toString()Ljava/lang/String;,core-platform-api,public-api,sdk,system-api,test-api
+Landroid/ranging/location/LocationRangingParams;->writeToParcel(Landroid/os/Parcel;I)V,public-api,sdk,system-api,test-api
 Landroid/ranging/oob/DeviceHandle$1;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;,public-api,sdk,system-api,test-api
 Landroid/ranging/oob/DeviceHandle$1;->newArray(I)[Ljava/lang/Object;,public-api,sdk,system-api,test-api
 Landroid/ranging/oob/DeviceHandle$Builder;-><init>(Landroid/ranging/RangingDevice;Landroid/ranging/oob/TransportHandle;)V,public-api,sdk,system-api,test-api
@@ -1266,6 +1273,11 @@ Landroid/uwb/timesync/TimesyncCallback$Stub;->onTransact(ILandroid/os/Parcel;Lan
 Landroid/uwb/timesync/TimesyncCallbackListener$$ExternalSyntheticLambda0;->run()V,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/uwb/timesync/TimesyncCallbackListener$$ExternalSyntheticLambda1;->run()V,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/uwb/timesync/TimesyncCallbackListener$$ExternalSyntheticLambda2;->run()V,core-platform-api,public-api,sdk,system-api,test-api
+Landroid/uwb/timesync/TimesyncConfig$1;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;,public-api,sdk,system-api,test-api
+Landroid/uwb/timesync/TimesyncConfig$1;->newArray(I)[Ljava/lang/Object;,public-api,sdk,system-api,test-api
+Landroid/uwb/timesync/TimesyncConfig;->describeContents()I,public-api,sdk,system-api,test-api
+Landroid/uwb/timesync/TimesyncConfig;->toString()Ljava/lang/String;,core-platform-api,public-api,sdk,system-api,test-api
+Landroid/uwb/timesync/TimesyncConfig;->writeToParcel(Landroid/os/Parcel;I)V,public-api,sdk,system-api,test-api
 Landroid/uwb/timesync/TimesyncEvent$1;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;,public-api,sdk,system-api,test-api
 Landroid/uwb/timesync/TimesyncEvent$1;->newArray(I)[Ljava/lang/Object;,public-api,sdk,system-api,test-api
 Landroid/uwb/timesync/TimesyncEvent;->BLE_LMP_EVENT_CONNECT_IND:I,sdk,system-api,test-api
@@ -1282,4 +1294,5 @@ Landroid/uwb/timesync/TimesyncEvent;->getEventCounter()I,sdk,system-api,test-api
 Landroid/uwb/timesync/TimesyncEvent;->getMacAddress()Ljava/lang/String;,sdk,system-api,test-api
 Landroid/uwb/timesync/TimesyncEvent;->getMaxClockSkewPpm()I,sdk,system-api,test-api
 Landroid/uwb/timesync/TimesyncEvent;->getUwbTimestampUs()J,sdk,system-api,test-api
+Landroid/uwb/timesync/TimesyncEvent;->toString()Ljava/lang/String;,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/uwb/timesync/TimesyncEvent;->writeToParcel(Landroid/os/Parcel;I)V,public-api,sdk,system-api,test-api
