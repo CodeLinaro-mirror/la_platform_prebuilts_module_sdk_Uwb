@@ -1,13 +1,1 @@
 // Signature format: 2.0
-package android.ranging {
-
-  public static final class RangingDataExtras.Builder {
-    ctor public RangingDataExtras.Builder();
-    method @NonNull public android.ranging.RangingDataExtras build();
-    method @NonNull public android.ranging.RangingDataExtras.Builder setBleSpecificData(@NonNull android.ranging.ble.BleSpecificData);
-    method @NonNull public android.ranging.RangingDataExtras.Builder setRttSpecificData(@NonNull android.ranging.wifi.rtt.WifiRttSpecificData);
-    method @NonNull public android.ranging.RangingDataExtras.Builder setUwbSpecificData(@NonNull android.ranging.uwb.UwbSpecificData);
-  }
-
-}
-
